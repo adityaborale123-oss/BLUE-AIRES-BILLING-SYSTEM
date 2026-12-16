@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Document Base Sheet -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,24 L64,24 L76,36 L76,82 C76,84.2 74.2,86 72,86 L32,86 C29.8,86 28,84.2 28,82 L28,28 C28,25.8 29.8,24 32,24 Z" />
+
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M64,24 L76,36 L64,36 Z" />
+
+    <!-- Invoice Header Bar -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M34,31 L60,31 C60.6,31 61,31.4 61,32 L61,35 C61,35.6 60.6,36 60,36 L34,36 C33.4,36 33,35.6 33,35 L33,32 C33,31.4 33.4,31 34,31 Z" />
+
+    <!-- Indian Rupee (₹) Symbol in Gold -->
+    <!-- Top Bar 1 -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M40,43 L54,43 C54.6,43 55,43.4 55,44 L55,45 C55,45.6 54.6,46 54,46 L40,46 C39.4,46 39,45.6 39,45 L39,44 C39,43.4 39.4,43 40,43 Z" />
+    <!-- Top Bar 2 -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M40,48 L52,48 C52.6,48 53,48.4 53,49 L53,50 C53,50.6 52.6,51 52,51 L40,51 C39.4,51 39,50.6 39,50 L39,49 C39,48.4 39.4,48 40,48 Z" />
+    <!-- Rupee Loop & Slanted Leg -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M42,43 L45,43 L45,55 C48,55 51,53.5 51,50 C51,46.5 48.5,45.5 46.5,45.5 L46.5,43 C50,43 54,45 54,50 C54,54.5 49.5,57.5 45.5,57.8 L54,68 L50,68 L42.5,59 L42,59 L42,68 L39,68 L39,43 Z" />
+
+    <!-- Invoice Table Lines -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M35,62 L70,62 C70.6,62 71,62.4 71,63 C71,63.6 70.6,64 70,64 L35,64 C34.4,64 34,63.6 34,63 C34,62.4 34.4,62 35,62 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M35,67 L68,67 C68.6,67 69,67.4 69,68 C69,68.6 68.6,69 68,69 L35,69 C34.4,69 34,68.4 34,68 C34,67.4 34.4,67 35,67 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M35,72 L58,72 C58.6,72 59,72.4 59,73 C59,73.6 58.6,74 58,74 L35,74 C34.4,74 34,73.4 34,73 C34,72.4 34.4,72 35,72 Z" />
+
+    <!-- e-Way Bill Circular Seal / Shield with Checkmark -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M68,68 C74.6,68 80,73.4 80,80 C80,86.6 74.6,92 68,92 C61.4,92 56,86.6 56,80 C56,73.4 61.4,68 68,68 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65.5,84.5 L60.5,79.5 L62.5,77.5 L65.5,80.5 L73.5,72.5 L75.5,74.5 Z" />
+</vector>

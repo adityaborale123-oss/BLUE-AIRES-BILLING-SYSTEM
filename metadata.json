@@ -1,0 +1,6 @@
+{
+  "name": "BLUE AIRES",
+  "description": "Tally Prime style invoicing with automatic SGST/CGST/IGST calculation, smart e-Way Bill generation thresholds, and automated GST filing dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
